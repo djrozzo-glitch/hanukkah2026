@@ -1,0 +1,11 @@
+Eight Lights · Artwork prompts
+
+Both assets were created with the built-in ImageGen tool and prepared for the web.
+
+art/canal-at-blue-hour.jpg
+
+Use case: illustration-story. Asset: full-bleed landscape setting for an interactive Hanukkah candle-lighting site. Create a richly hand-inked two-color woodcut of a winter Amsterdam canal at blue hour, seen from across the canal. Wide landscape, 3:2. Frame the scene with steep, idiosyncratic Dutch canal gables and tiny glowing apricot windows mostly on the far left and right thirds. Near-black canal water and snow-dusted quay at the bottom, delicate flecks of snowfall and a small crescent high on the right, with a quietly luminous royal cobalt blue sky. Middle 50% is a restrained open area with sky and low-contrast water; an interactive brass object will be composited there by the web code. Buildings detailed but graphic, with bold directional cuts and distinct relief-print hatching. Think an independently designed 1930s European winter holiday book jacket, with exceptionally deliberate composition, visible engraved grain, imperfect ink impressions and ultramarine-to-inky contrast. Palette restricted to deep ink navy, vivid ultramarine, muted powder blue snow, sparing warm copper/apricot window accents. Edge-to-edge ink, no paper margin or border. No text, letters, labels, logos or signatures. No candles, menorahs, lanterns in foreground, people, cars, Christmas symbols, digital gradients or glossy effects.
+
+art/flame-stamp.png
+
+Use case: illustration-story. Asset: a single candle-flame stamp for a Hanukkah web experience, to appear on top of each individually lit candle. One narrow upright flame, full silhouette entirely visible, softly curling near the tip, with simple nested three-ink shapes, buttercream inner core, apricot center, burnt vermilion outline. Printmaker’s imperfect edges, tiny dry-ink gaps confined inside the shape, flat saturate ink, woodcut ex libris, elegant asymmetry. The bottom must be centered beneath the flame, compact tapered baseline. No candle, wick, letters, labels, frame, background, checkerboard, shadow, smoke, sparks or ambient glow; actual alpha transparency surrounding the shape. Portrait flame centered on the canvas occupying roughly two thirds of its height. Crisp graphic simple form legible when reduced to 18 × 30 pixels.
