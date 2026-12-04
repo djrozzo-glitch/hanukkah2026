@@ -10,4 +10,4 @@ City data is adapted from [GeoNames](https://www.geonames.org/) under [CC BY 4.0
 
 ## Publication
 
-This repository is the source for `https://weirdflex.online/hanukkah2026/`. The runtime files (`index.html`, `app.js`, `style.css`, and `art/`) are published under `hanukkah2026/` in `djrozzo-glitch/weirdflex`. Update that directory and its `.source-commit` when publishing a change. Cloudflare Pages deploys the WeirdFlex repository’s `main` branch.
+This repository is the source for `https://weirdflex.online/hanukkah2026/`. The runtime files (`index.html`, `app.js`, `style.css`, `art/`, and `audio/`) are published under `hanukkah2026/` in `djrozzo-glitch/weirdflex`. Update that directory and its `.source-commit` when publishing a change. Cloudflare Pages deploys the WeirdFlex repository’s `main` branch.
